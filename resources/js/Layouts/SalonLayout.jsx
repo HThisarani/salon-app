@@ -21,7 +21,7 @@ export default function SalonLayout({ children }) {
 
                     <button
                         type="button"
-                        className="rounded-md border border-pink-200 px-3 py-1 text-pink-600 md:hidden"
+                        className="menu-btn md:hidden"
                         onClick={() => setOpen(!open)}
                     >
                         Menu
@@ -55,9 +55,9 @@ export default function SalonLayout({ children }) {
                 </div>
 
                 {user?.role === 'admin' && (
-                    <div className="border-t border-purple-100 bg-purple-50/70">
+                    <div className="admin-bar">
                         <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-1 px-4 py-1.5 text-sm">
-                            <span className="mr-2 font-semibold text-purple-700">Admin:</span>
+                            <span className="mr-2 font-semibold text-pink-300">Admin:</span>
                             <NavLink name="admin.dashboard">Dashboard</NavLink>
                             <NavLink name="admin.appointments.index">Appointments</NavLink>
                             <NavLink name="admin.services.index">Services</NavLink>
